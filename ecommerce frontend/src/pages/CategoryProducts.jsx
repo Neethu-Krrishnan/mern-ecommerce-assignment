@@ -118,11 +118,13 @@ function CategoryProducts() {
                                 <div className="col-md-6 col-lg-4 mb-4" key={product._id}>
                                     <div className="card h-100 shadow-sm">
                                         <img
-                                            src={
-                                                product.image?.startsWith("/product-images/")
-                                                    ? `http://localhost:5000${product.image}`
-                                                    : product.image || "https://placehold.co/300x200"
-                                            }
+                                            
+src={
+    product.image?.startsWith("/product-images/")
+        ? `https://mern-ecommerce-assignment.onrender.com${product.image}`
+        : product.image || "https://placehold.co/300x200"
+}
+
                                             className="card-img-top"
                                             alt={product.name}
                                         />

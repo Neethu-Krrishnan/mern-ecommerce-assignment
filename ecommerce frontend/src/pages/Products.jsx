@@ -64,10 +64,11 @@ function Products() {
 
 
 
+
                                 <img
                                     src={
                                         product.image?.startsWith("/product-images/")
-                                            ? `http://localhost:5000${product.image}`
+                                            ? `https://mern-ecommerce-assignment.onrender.com${product.image}`
                                             : product.image || "https://placehold.co/300x200"
                                     }
                                     className="card-img-top"
@@ -79,6 +80,8 @@ function Products() {
                                         padding: "10px"
                                     }}
                                 />
+
+
 
                                 <div className="card-body">
                                     <h5>{product.name}</h5>
